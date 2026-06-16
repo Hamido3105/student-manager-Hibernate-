@@ -1,0 +1,10 @@
+C:\Users\Hamido\student-manager\src\main\java\com\example\dao\StudentDAO.java
+C:\Users\Hamido\student-manager\src\main\java\com\example\dao\StudentDAOImpl.java
+C:\Users\Hamido\student-manager\src\main\java\com\example\model\Student.java
+C:\Users\Hamido\student-manager\src\main\java\com\example\service\StudentService.java
+C:\Users\Hamido\student-manager\src\main\java\com\example\servlet\AddStudentServlet.java
+C:\Users\Hamido\student-manager\src\main\java\com\example\servlet\DeleteStudentServlet.java
+C:\Users\Hamido\student-manager\src\main\java\com\example\servlet\EditStudentServlet.java
+C:\Users\Hamido\student-manager\src\main\java\com\example\servlet\StudentListServlet.java
+C:\Users\Hamido\student-manager\src\main\java\com\example\util\DBConnection.java
+C:\Users\Hamido\student-manager\src\main\java\com\example\util\HibernateUtil.java
